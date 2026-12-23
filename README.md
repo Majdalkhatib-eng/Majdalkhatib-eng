@@ -31,9 +31,9 @@ I build **real-time systems where signals, images, and sound meet** — from GPU
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
 | 🎬 **[pytorch-gpu-cinema-engine](https://github.com/Majdalkhatib-eng/pytorch-gpu-cinema-engine)** | GPU-accelerated 2D cinematic rendering with zero-copy FFmpeg pipe streaming | PyTorch · FFmpeg |
-| 🎙️ **[numpy-audio-spectral-denoiser](https://github.com/Majdalkhatib-eng/numpy-audio-spectral-denoiser)** | NumPy-based spectral audio denoising with adaptive noise estimation | Python · NumPy · DSP |
-| 🖼️ **[opencv-saliency-retargeting-engine](https://github.com/Majdalkhatib-eng/opencv-saliency-retargeting-engine)** | Saliency-aware image retargeting that preserves visually important content | Python · OpenCV |
-| 🎨 **[semantic-image-colorization-engine](https://github.com/Majdalkhatib-eng/semantic-image-colorization-engine)** | Semantic image colorization with region-aware color transfer | Python · Computer Vision |
+| 🎙️ **[numpy-audio-mastering-dsp](https://github.com/Majdalkhatib-eng/numpy-audio-mastering-dsp)** | DSP library built on NumPy — cathedral reverb, sub-harmonic synthesis, and mastering tools | Python · NumPy · DSP |
+| 🖼️ **[opencv-saliency-chiaroscuro](https://github.com/Majdalkhatib-eng/opencv-saliency-chiaroscuro)** | Content-aware saliency cropping with adaptive chiaroscuro lighting | Python · OpenCV |
+| 🎞️ **[semantic-subtitle-scene-director](https://github.com/Majdalkhatib-eng/semantic-subtitle-scene-director)** | Acoustic subtitle alignment, scene scheduling, and SHA-256 telemetry | Python · Audio · Video |
 
 ## Focus Areas
 
