@@ -2,7 +2,7 @@
 
 # Majd Alkhatib
 
-### Computer Vision · Audio DSP · GPU Systems Engineer
+### Computer Vision · Audio DSP · GPU Systems
 
 **M.Sc. Electrical Engineering & Information Technology**  
 Leibniz University Hannover · Hannover, Germany
@@ -19,32 +19,34 @@ Leibniz University Hannover · Hannover, Germany
 
 ## 👋 About Me
 
-Engineer building **real-time systems where signals, images, and sound meet** — from GPU-accelerated rendering pipelines to intelligent audio processing. I turn research ideas into fast, practical, well-documented software, and I communicate technical work clearly to both engineers and non-technical audiences.
+I build **real-time systems where signals, images, and sound meet** — from GPU-accelerated rendering pipelines to audio signal processing. My public work below is small, focused, and documented: each code project ships with a README, a runnable demo, and a `requirements.txt`.
 
 - 🎓 &nbsp;**Education:** M.Sc. EE & IT, Leibniz University Hannover
 - 🔭 &nbsp;**Focus:** computer vision, audio DSP, GPU pipelines, real-time systems
-- ⚡ &nbsp;**Strengths:** zero-copy streaming, low-latency design, efficient computation
 - 📖 &nbsp;**Creator:** [Gedankenchronik](https://github.com/Majdalkhatib-eng/gedankenchronik) — a chronicle of thoughts, shared across video and social channels
 - 📍 &nbsp;**Based in:** Hannover, Germany (UTC+01:00)
 
-## 📊 At a Glance
+## 📊 At a Glance — Real Numbers
 
-| | |
+| Metric | Value |
 | :--- | :--- |
-| 🚀 Public projects | **5 pinned projects** across vision, audio, GPU & media |
+| 🚀 Public repositories | **6** (5 pinned projects + this profile) |
+| 💻 Python code projects | **4** — each with README, `demo.py`, and `requirements.txt` |
+| 📖 In development | **1** — Gedankenchronik (documentation & roadmap stage) |
 | 🧰 Core stack | Python · PyTorch · OpenCV · NumPy · FFmpeg |
-| 🎯 Domains | Computer Vision · Audio DSP · GPU Pipelines · Real-Time Systems |
-| 🎬 Content | Gedankenchronik on YouTube, Facebook & TikTok |
+| 🎬 Content channels | Gedankenchronik on YouTube, Facebook & TikTok |
+
+*Numbers verified against this GitHub profile on 23 December 2026. No inflated claims — what you see is what is in the repositories.*
 
 ## 🚀 Featured Projects
 
 | Project | What it does | Key highlight | Stack |
 | :--- | :--- | :--- | :--- |
-| 🎬 **[pytorch-gpu-cinema-engine](https://github.com/Majdalkhatib-eng/pytorch-gpu-cinema-engine)** | GPU-accelerated 2D cinematic rendering engine | Zero-copy FFmpeg pipe streaming | PyTorch · FFmpeg |
-| 🎙️ **[numpy-audio-mastering-dsp](https://github.com/Majdalkhatib-eng/numpy-audio-mastering-dsp)** | Audio mastering DSP library built on NumPy | Cathedral reverb & sub-harmonic synthesis | Python · NumPy · DSP |
-| 🖼️ **[opencv-saliency-chiaroscuro](https://github.com/Majdalkhatib-eng/opencv-saliency-chiaroscuro)** | Content-aware image cropping & lighting | Saliency detection + adaptive chiaroscuro | Python · OpenCV |
+| 🎬 **[pytorch-gpu-cinema-engine](https://github.com/Majdalkhatib-eng/pytorch-gpu-cinema-engine)** | GPU-accelerated 2D cinematic rendering engine | Zero-copy FFmpeg pipe streaming, documented benchmark in repo | PyTorch · FFmpeg |
+| 🎙️ **[numpy-audio-mastering-dsp](https://github.com/Majdalkhatib-eng/numpy-audio-mastering-dsp)** | Audio mastering DSP library built on NumPy | Cathedral reverb, sub-harmonic synthesis, lookahead ducking | Python · NumPy · DSP |
+| 🖼️ **[opencv-saliency-chiaroscuro](https://github.com/Majdalkhatib-eng/opencv-saliency-chiaroscuro)** | Content-aware image cropping & lighting | Saliency detection + adaptive chiaroscuro normalization | Python · OpenCV |
 | 🎞️ **[semantic-subtitle-scene-director](https://github.com/Majdalkhatib-eng/semantic-subtitle-scene-director)** | Semantic subtitle & scene direction for video | Acoustic alignment, scene scheduling, SHA-256 telemetry | Python · Audio · Video |
-| 📖 **[gedankenchronik](https://github.com/Majdalkhatib-eng/gedankenchronik)** | Chronicle for capturing, structuring & revisiting ideas | Dated entries, tags, search & reflection roadmap | Python · Markdown |
+| 📖 **[gedankenchronik](https://github.com/Majdalkhatib-eng/gedankenchronik)** | Chronicle for capturing, structuring & revisiting ideas | In development — documentation and roadmap published | Python · Markdown |
 
 ## 🧰 Tech Stack
 
