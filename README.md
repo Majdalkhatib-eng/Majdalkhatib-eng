@@ -23,7 +23,7 @@ I build **real-time systems where signals, images, and sound meet** — from GPU
 
 - 🎓 &nbsp;**Education:** M.Sc. EE & IT, Leibniz University Hannover
 - 🔭 &nbsp;**Focus:** computer vision, audio DSP, GPU pipelines, real-time systems
-- 📖 &nbsp;**Creator:** [Gedankenchronik](https://github.com/Majdalkhatib-eng/gedankenchronik) — a chronicle of thoughts, shared across video and social channels
+- 📖 &nbsp;**Creator:** [Gedankenchronik](https://github.com/Majdalkhatib-eng/gedankenchronik) — an AI philosophy video pipeline (two-voice TTS, generated scenes, timed captions, GPU rendering)
 - 📍 &nbsp;**Based in:** Hannover, Germany (UTC+01:00)
 
 ## 📊 At a Glance — Real Numbers
@@ -31,8 +31,8 @@ I build **real-time systems where signals, images, and sound meet** — from GPU
 | Metric | Value |
 | :--- | :--- |
 | 🚀 Public repositories | **6** (5 pinned projects + this profile) |
-| 💻 Python code projects | **4** — each with README, `demo.py`, and `requirements.txt` |
-| 📖 In development | **1** — Gedankenchronik (documentation & roadmap stage) |
+| 💻 Python code projects | **5** — vision, audio DSP, GPU rendering, subtitles & AI video pipeline |
+| 📖 AI video pipeline | **Gedankenchronik** — clean pipeline: TTS duels, scenes, captions, GPU render |
 | 🧰 Core stack | Python · PyTorch · OpenCV · NumPy · FFmpeg |
 | 🎬 Content channels | Gedankenchronik on YouTube, Facebook & TikTok |
 
@@ -46,7 +46,7 @@ I build **real-time systems where signals, images, and sound meet** — from GPU
 | 🎙️ **[numpy-audio-mastering-dsp](https://github.com/Majdalkhatib-eng/numpy-audio-mastering-dsp)** | Audio mastering DSP library built on NumPy | Cathedral reverb, sub-harmonic synthesis, lookahead ducking | Python · NumPy · DSP |
 | 🖼️ **[opencv-saliency-chiaroscuro](https://github.com/Majdalkhatib-eng/opencv-saliency-chiaroscuro)** | Content-aware image cropping & lighting | Saliency detection + adaptive chiaroscuro normalization | Python · OpenCV |
 | 🎞️ **[semantic-subtitle-scene-director](https://github.com/Majdalkhatib-eng/semantic-subtitle-scene-director)** | Semantic subtitle & scene direction for video | Acoustic alignment, scene scheduling, SHA-256 telemetry | Python · Audio · Video |
-| 📖 **[gedankenchronik](https://github.com/Majdalkhatib-eng/gedankenchronik)** | Chronicle for capturing, structuring & revisiting ideas | In development — documentation and roadmap published | Python · Markdown |
+| 📖 **[gedankenchronik](https://github.com/Majdalkhatib-eng/gedankenchronik)** | AI philosophy video pipeline for the Gedankenchronik channel | Two-voice TTS duels, generated scenes, timed captions, GPU rendering | Python · TTS · FFmpeg · PyTorch |
 
 ## 🧰 Tech Stack
 
