@@ -59,6 +59,9 @@ I build **real-time systems where signals, images, and sound meet** — from GPU
 
 ## 📺 Gedankenchronik — Follow the Journey
 
+**What makes it different:** ✅ quality gates before publishing · ⏱️ word-timed captions · 🎙️ natural two-voice TTS, **no artificial speedup** · 🩸 verified historical wounds, never invented · ⚔️ five-scene two-voice duel · 🎨 generated scene for every sentence · 🚀 GPU render (PyTorch/OpenCV/FFmpeg) · 🕐 publishing scheduled at platform peak times · 🖼️ platform-specific thumbnails & covers.
+
+
 <div align="center">
 
 [![YouTube](https://img.shields.io/badge/YouTube-@GEDANKENCHRONIK-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@GEDANKENCHRONIK)
